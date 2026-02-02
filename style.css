@@ -1,0 +1,18 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: gold
+}
+
+footer {
+    background-color: turquoise
+}
+
+.h12 {
+    text-align: center;
+    border: 10px
+    solid pink;
+    color: gold;
+    
